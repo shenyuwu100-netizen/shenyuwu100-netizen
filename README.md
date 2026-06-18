@@ -51,10 +51,25 @@ These are the projects I am building for an AI internship portfolio. I focus on 
 | --- | --- | --- | --- |
 | [`rag-knowledge-assistant`](https://github.com/shenyuwu100-netizen/rag-knowledge-assistant) | From-scratch RAG-style assistant with document chunking, TF-IDF retrieval, grounded answers, citations, CLI, and tests | Python, IR, RAG basics | Ready to publish |
 | [`ml-house-price-prediction`](https://github.com/shenyuwu100-netizen/ml-house-price-prediction) | End-to-end regression workflow with CSV data, train/test split, feature scaling, gradient descent, metrics, and generated report | Python, ML fundamentals | Ready to publish |
+| [`algorithm-lab`](https://github.com/shenyuwu100-netizen/algorithm-lab) | Classic algorithm patterns: binary search, sorting, BFS, Dijkstra, knapsack, and LIS with tests | Python, algorithms, data structures | Ready to publish |
+| [`mini-transformer-attention`](https://github.com/shenyuwu100-netizen/mini-transformer-attention) | From-scratch scaled dot-product attention, causal mask, and sinusoidal positional encoding | Python, Transformer basics, LLM fundamentals | Ready to publish |
+| [`llm-tool-agent-sandbox`](https://github.com/shenyuwu100-netizen/llm-tool-agent-sandbox) | Deterministic LLM tool-calling pattern with planner, safe calculator, note search, trace, and tests | Python, agents, tool calling | Ready to publish |
+| [`sentiment-analysis-nlp`](https://github.com/shenyuwu100-netizen/sentiment-analysis-nlp) | From-scratch sentiment classifier with tokenization, Naive Bayes, metrics, predictions, and report | Python, NLP, classification | Ready to publish |
 | `model-inference-api` | Package a trained model as a simple API with request validation and inference response | FastAPI, Python, REST API | Next |
-| `sentiment-analysis-nlp` | Text cleaning, TF-IDF/embedding features, sentiment classification, and evaluation metrics | Python, NLP, scikit-learn | Next |
 | `cv-image-classifier` | Train an image classification model and compare baseline vs improved model performance | PyTorch, OpenCV, CNN | Planned |
 | `ai-resume-analyzer` | Extract resume information, match job descriptions, and generate improvement suggestions | Python, LLM API, prompt engineering | Planned |
+
+## Portfolio Coverage
+
+| Direction | Evidence in my GitHub |
+| --- | --- |
+| Algorithm fundamentals | `algorithm-lab` |
+| Machine learning basics | `ml-house-price-prediction` |
+| NLP basics | `sentiment-analysis-nlp` |
+| LLM application | `rag-knowledge-assistant` |
+| LLM agent workflow | `llm-tool-agent-sandbox` |
+| Transformer understanding | `mini-transformer-attention` |
+| Engineering habits | Tests, CLIs, README files, generated reports, reproducible commands |
 
 ## Project Standards
 
