@@ -17,6 +17,19 @@
 - I care about: clear code, reproducible experiments, readable documentation, and practical demos.
 - Goal: turn learning into visible projects that recruiters and engineers can quickly understand.
 
+## Recruiter Quick View
+
+If you are reviewing my GitHub for an AI internship, these repositories are the best starting points:
+
+| Start here | What to look for |
+| --- | --- |
+| [`rag-knowledge-assistant`](https://github.com/shenyuwu100-netizen/rag-knowledge-assistant) | RAG pipeline thinking: chunking, retrieval, grounded answers, citations, CLI, and tests |
+| [`llm-tool-agent-sandbox`](https://github.com/shenyuwu100-netizen/llm-tool-agent-sandbox) | LLM application engineering: planner, tool calling, safe tool execution, traceable outputs |
+| [`mini-transformer-attention`](https://github.com/shenyuwu100-netizen/mini-transformer-attention) | Model fundamentals: scaled dot-product attention, causal mask, positional encoding |
+| [`ml-house-price-prediction`](https://github.com/shenyuwu100-netizen/ml-house-price-prediction) | ML workflow: train/test split, scaling, gradient descent, MAE/RMSE/R2, generated report |
+| [`sentiment-analysis-nlp`](https://github.com/shenyuwu100-netizen/sentiment-analysis-nlp) | NLP basics: tokenization, Naive Bayes, accuracy/precision/recall/F1, prediction report |
+| [`algorithm-lab`](https://github.com/shenyuwu100-netizen/algorithm-lab) | Coding fundamentals: search, sorting, graph algorithms, dynamic programming, tests |
+
 ## AI Internship Focus
 
 | Area | What I am building | Why it matters |
