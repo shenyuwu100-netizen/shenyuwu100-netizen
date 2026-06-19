@@ -24,6 +24,7 @@ If you are reviewing my GitHub for an AI internship, these repositories are the 
 | Start here | What to look for |
 | --- | --- |
 | [`rag-knowledge-assistant`](https://github.com/shenyuwu100-netizen/rag-knowledge-assistant) | RAG pipeline thinking: chunking, retrieval, grounded answers, citations, CLI, and tests |
+| [`model-inference-api`](https://github.com/shenyuwu100-netizen/model-inference-api) | Model-serving engineering: FastAPI routes, request validation, service layer, health check, CLI smoke tests |
 | [`llm-tool-agent-sandbox`](https://github.com/shenyuwu100-netizen/llm-tool-agent-sandbox) | LLM application engineering: planner, tool calling, safe tool execution, traceable outputs |
 | [`mini-transformer-attention`](https://github.com/shenyuwu100-netizen/mini-transformer-attention) | Model fundamentals: scaled dot-product attention, causal mask, positional encoding |
 | [`ml-house-price-prediction`](https://github.com/shenyuwu100-netizen/ml-house-price-prediction) | ML workflow: train/test split, scaling, gradient descent, MAE/RMSE/R2, generated report |
@@ -67,8 +68,8 @@ These are the projects I am building for an AI internship portfolio. I focus on 
 | [`algorithm-lab`](https://github.com/shenyuwu100-netizen/algorithm-lab) | Classic algorithm patterns: binary search, sorting, BFS, Dijkstra, knapsack, and LIS with tests | Python, algorithms, data structures | Published |
 | [`mini-transformer-attention`](https://github.com/shenyuwu100-netizen/mini-transformer-attention) | From-scratch scaled dot-product attention, causal mask, and sinusoidal positional encoding | Python, Transformer basics, LLM fundamentals | Published |
 | [`llm-tool-agent-sandbox`](https://github.com/shenyuwu100-netizen/llm-tool-agent-sandbox) | Deterministic LLM tool-calling pattern with planner, safe calculator, note search, trace, and tests | Python, agents, tool calling | Published |
+| [`model-inference-api`](https://github.com/shenyuwu100-netizen/model-inference-api) | Serve model predictions through FastAPI with request validation, service layer, CLI smoke tests, and unit tests | FastAPI, Python, model serving | Published |
 | [`sentiment-analysis-nlp`](https://github.com/shenyuwu100-netizen/sentiment-analysis-nlp) | From-scratch sentiment classifier with tokenization, Naive Bayes, metrics, predictions, and report | Python, NLP, classification | Published |
-| `model-inference-api` | Package a trained model as a simple API with request validation and inference response | FastAPI, Python, REST API | Next |
 | `cv-image-classifier` | Train an image classification model and compare baseline vs improved model performance | PyTorch, OpenCV, CNN | Planned |
 | `ai-resume-analyzer` | Extract resume information, match job descriptions, and generate improvement suggestions | Python, LLM API, prompt engineering | Planned |
 
@@ -79,6 +80,7 @@ These are the projects I am building for an AI internship portfolio. I focus on 
 | Algorithm fundamentals | `algorithm-lab` |
 | Machine learning basics | `ml-house-price-prediction` |
 | NLP basics | `sentiment-analysis-nlp` |
+| Model serving | `model-inference-api` |
 | LLM application | `rag-knowledge-assistant` |
 | LLM agent workflow | `llm-tool-agent-sandbox` |
 | Transformer understanding | `mini-transformer-attention` |
